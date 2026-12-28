@@ -11,7 +11,7 @@
     "image": "https://avatars.githubusercontent.com/u/615265?v=4",
     "email": "me@gilbertsanchez.com",
     "url": "https://gilbertsanchez.com",
-    "summary": "Staff Software Engineer with deep expertise in Windows platform engineering, PowerShell tooling, and developer experience. Proven track record of shipping CLI tooling, automation pipelines, and AI-augmented workflows across large enterprises—including hands-on work with LLM integration and RAG systems. Passionate about making developer tools fast, reliable, and delightful to adopt, with an active open source presence in the PowerShell ecosystem.",
+    "summary": "Staff software engineer and team lead specializing in Windows platform engineering, PowerShell tooling, and infrastructure automation. Leads teams building self-service automation, secure internal APIs, observability, and AI-augmented developer workflows for large enterprises. Active open source contributor in the PowerShell ecosystem.",
     "location": {
       "region": "California",
       "postalCode": "95111",
@@ -47,19 +47,21 @@
       "highlights": [
         "Developed a Windows-specific, self-service installation script for Claude Code—automating enterprise configuration and user environment variable management—shipped beyond normal team scope to accelerate AI tooling adoption company-wide.",
         "Engineered a GitHub Actions-based RAG pipeline to automate documentation generation and retrieval, processing thousands of documents for the team and scaling adoption to dozens of teams across the organization.",
-        "Led the Automation team in advancing DevOps practices across the organization, emphasizing automation, scalability, and operational efficiency.",
+        "Led a team that shipped hundreds of changes with a revert rate under 1%, delegating full projects to engineers.",
         "Architected and implemented a comprehensive PowerShell module template, significantly improving development workflows and code quality.",
         "Developed and maintained a robust build pipeline for PowerShell modules to ensure consistent quality and reliability in deployments.",
-        "Collaborated with cross-functional teams to enhance the overall health and reliability of the Windows fleet, ensuring alignment with organizational goals.",
-        "Implemented testing frameworks to ensure that services are robust and resilient, minimizing downtime and enhancing user experience.",
-        "Closed significant application-security vulnerabilities—an authentication bypass and a privilege-escalation flaw—identified in coordination with the red team, and separated authentication from authorization to support a broader zero-trust rollout.",
-        "Consolidated a sprawling set of internal infrastructure services into a shared core library with a documented architecture decision record, enabling a versioned, multi-region rollout.",
+        "Directed staged fleet rollouts of access control, DNS, and endpoint-security automation from canary to full production, with zero code reverts.",
+        "Cut a core API's test runtime by more than half and set team standards for route, contract, and fail-secure testing.",
+        "Closed application-security vulnerabilities with the red team, separated authentication from authorization, and added startup checks that block unauthenticated API routes.",
+        "Consolidated internal infrastructure services into a shared core library with automated synchronization, enabling versioned, multi-region rollouts.",
         "Diagnosed and resolved a cross-team latency issue in a core internal API by optimizing directory-lookup routing, substantially improving response times.",
         "Decommissioned legacy VM-provisioning code and root-caused a systemic clock-skew failure that was silently breaking automated server provisioning.",
         "Built an internal AI coding-agent skill marketplace and shipped reusable developer-tooling skills adopted team-wide.",
         "Stabilized the Windows setup path for a company-wide AI coding-agent rollout, substantially reducing related support requests from across the company.",
-        "Extended endpoint-security and package-management automation across the legacy server fleet, and refactored an internal AI-harness provisioning tool into a single script for CEO self-service access.",
-        "Partnered across security, networking, and cloud teams on authentication and network-security migrations, resolving cross-team production incidents, and mentored direct reports through structured one-on-ones."
+        "Set the strategy for replacing a legacy configuration-management platform with custom automation, moving core Windows configuration onto the new system.",
+        "Led distributed tracing for internal infrastructure APIs from kickoff to production in weeks, including a first-of-its-kind OpenTelemetry process for PowerShell 5.1.",
+        "Launched automated code scanning across dozens of repositories, reducing security-policy violations.",
+        "Partnered with security, networking, and cloud teams on migrations and production incidents; mentored engineers and served as hiring manager for an internship."
       ]
     },
     {
@@ -69,6 +71,7 @@
       "endDate": "2024-01-05",
       "summary": "Spearheaded initiatives to enhance the overall health and reliability of the Windows fleet encompassing desktops, laptops, and VDI, aligning with board requirements while ensuring optimal performance.",
       "highlights": [
+        "Supported configuration and reliability for a Windows fleet of tens of thousands of servers and laptops.",
         "Pioneered the advocacy and leadership in promoting PowerShell best practices, driving efforts to elevate code quality company-wide.",
         "Established a robust build pipeline for PowerShell modules and streamlined module management on all devices, enhancing operational effectiveness.",
         "Seamlessly orchestrated the transition from on-premise Configuration Manager to Microsoft Intune, achieving minimal user disruption and reducing technical debt by sunsetting on-premises services in favor of a streamlined cloud solution.",
@@ -350,8 +353,21 @@
         "Systems Analysis",
         "GitHub Actions",
         "Open Source",
-        "Chef.io",
-        "Monitoring"
+        "Monitoring",
+        "OpenTelemetry",
+        "Puppet",
+        "Infrastructure as Code"
+      ]
+    },
+    {
+      "name": "Security",
+      "level": "Proficient",
+      "keywords": [
+        "API Authentication and Authorization",
+        "Zero Trust",
+        "CodeQL",
+        "Static Analysis",
+        "mTLS"
       ]
     },
     {
@@ -382,7 +398,10 @@
         "Mentoring",
         "Cross-functional Collaboration",
         "Project Management",
-        "Psychological Safety"
+        "Psychological Safety",
+        "Hiring and Interviewing",
+        "Technical Direction",
+        "Delegation"
       ]
     },
     {
@@ -417,7 +436,9 @@
         "Python",
         "Golang",
         "Rust",
-        "Hack"
+        "Pode",
+        "REST APIs",
+        "TDD"
       ]
     },
     {
